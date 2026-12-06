@@ -9,7 +9,7 @@ player's own world population (bots, crowds) and events stay as they are (POPULA
 POPULATION_KEYS = ("bots", "bots_roster", "bots_online", "bots_growth", "bots_pass_loot", "bot_social", "bot_memory", "bot_story",
                    "bot_gates", "bot_signet", "crowds", "crowds_per_zone", "crowds_chat", "crowds_chat_amount", "crowds_chat_ai",
                    "crowds_field", "crowds_field_parties", "crowd_gates", "crowd_meet", "events", "event_harvest",
-                   "event_starlight", "event_egg_hunt", "event_horro", "event_doll", "claim_shield")
+                   "event_starlight", "event_egg_hunt", "event_horro", "event_doll", "event_sunbreeze", "event_celestial", "claim_shield")
 
 ERA_PLUS = {'map.EXP_RATE': 1.0,
  'main.EXP_RATE': 1.0,

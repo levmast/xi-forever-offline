@@ -89,6 +89,10 @@ S("event_starlight", "world", "Seasonal events", SWITCH, "Starlight Celebration"
 S("event_egg_hunt", "world", "Seasonal events", SWITCH, "Egg Hunt")
 S("event_horro", "world", "Seasonal events", SWITCH, "Horro's Visit")
 S("event_doll", "world", "Seasonal events", SWITCH, "Doll Festival")
+S("event_sunbreeze", "world", "Seasonal events", SWITCH, "Sunbreeze Festival",
+  tip="Moogles in the six town areas sell the swimsuits, yukata and Sunbreeze outfits (August, or all year with Always on).")
+S("event_celestial", "world", "Seasonal events", SWITCH, "Celestial Nights",
+  tip="Moogles in the six town areas sell the yukata, happi and swimsuits (July 1-14, or all year with Always on).")
 
 # (2026-12-04, D10) settings that would make items free: not used at squad bags level 3 (the server ignores them there,
 # squad.lua squadAllGear / squad_juice.lua). The Rules page greys their switches while level 3 is on; their saved values
